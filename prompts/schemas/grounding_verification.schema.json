@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prompts/schemas/grounding_verification.schema.json",
+  "title": "GroundingVerificationV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "promptVersion",
+    "resumeId",
+    "overallStatus",
+    "verifiedClaimsCount",
+    "flaggedClaimsCount",
+    "findings",
+    "uncertainties"
+  ],
+  "properties": {
+    "promptVersion": { "type": "string", "const": "v1" },
+    "resumeId": { "type": ["string", "null"] },
+    "overallStatus": {
+      "type": "string",
+      "enum": ["verified", "flagged_issues", "unverifiable"]
+    },
+    "verifiedClaimsCount": { "type": "integer", "minimum": 0 },
+    "flaggedClaimsCount": { "type": "integer", "minimum": 0 },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["field", "claimedValue", "verdict", "evidenceReference", "correction"],
+        "properties": {
+          "field": { "type": "string" },
+          "claimedValue": { "type": "string" },
+          "verdict": {
+            "type": "string",
+            "enum": ["supported", "unsupported", "contradicted", "unverifiable"]
+          },
+          "evidenceReference": { "type": ["string", "null"] },
+          "correction": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "uncertainties": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

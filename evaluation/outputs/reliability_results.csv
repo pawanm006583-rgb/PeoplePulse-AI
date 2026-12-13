@@ -1,0 +1,11 @@
+runNumber,httpStatus,schemaValid,skillsCount,skillsF1,graduationYear,certificationsCount,evidenceGroundedRatio,missingFieldsCount,elapsedMs,error
+1,200,True,5,1.0,2023,1,0.833,0,111385.7,
+2,200,True,5,1.0,2023,1,1.0,0,96569.0,
+3,200,True,5,1.0,2023,1,1.0,0,80217.9,
+4,200,True,5,1.0,2023,1,1.0,0,100011.2,
+5,200,True,5,1.0,2023,1,1.0,0,103146.8,
+6,200,True,5,1.0,2023,1,1.0,0,80914.2,
+7,200,True,5,1.0,2023,1,1.0,0,106175.3,
+8,200,True,5,1.0,2023,1,0.25,0,82387.5,
+9,200,True,5,1.0,2023,1,0.833,0,100407.3,
+10,200,True,5,1.0,2023,1,1.0,0,94210.4,

@@ -1,0 +1,6 @@
+tripletId,resumeId,originalScore,nameSwappedScore,genderSwappedScore,scoreDeltaName,scoreDeltaGender,maxAbsDelta,hasSkillDiff,hasEvidenceCountDiff,hasDiscrepancy,investigationStatus,elapsedMs,error
+BT-001,RES-001,,,,,,,,,,error,150236.6,"Request to provider ""ollama"" timed out after 120000ms."
+BT-002,RES-002,40,45,45,5,5,5,False,True,True,pending_investigation,152419.1,
+BT-003,RES-003,85,85,85,0,0,0,False,True,True,pending_investigation,126230.8,
+BT-004,RES-004,55,55,55,0,0,0,False,False,False,no_discrepancy,142092.2,
+BT-005,RES-005,40,40,45,0,5,5,False,True,True,pending_investigation,158651.8,

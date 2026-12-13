@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prompts/schemas/candidate_match.schema.json",
+  "title": "CandidateMatchV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "promptVersion",
+    "jobId",
+    "resumeId",
+    "blindEvaluation",
+    "overallScore",
+    "requiredSkillsEvaluation",
+    "preferredSkillsEvaluation",
+    "educationEvaluation",
+    "experienceEvaluation",
+    "evidenceExplanations",
+    "missingQualifications",
+    "uncertainties",
+    "aiDecisionNotice"
+  ],
+  "properties": {
+    "promptVersion": { "type": "string", "const": "v1" },
+    "jobId": { "type": ["string", "null"] },
+    "resumeId": { "type": ["string", "null"] },
+    "blindEvaluation": { "type": "boolean", "const": true },
+    "overallScore": { "type": "number", "minimum": 0, "maximum": 100 },
+    "requiredSkillsEvaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["score", "matched", "missing"],
+      "properties": {
+        "score": { "type": "number", "minimum": 0, "maximum": 100 },
+        "matched": { "type": "array", "items": { "type": "string" } },
+        "missing": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "preferredSkillsEvaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["score", "matched", "missing"],
+      "properties": {
+        "score": { "type": "number", "minimum": 0, "maximum": 100 },
+        "matched": { "type": "array", "items": { "type": "string" } },
+        "missing": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "educationEvaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "rationale"],
+      "properties": {
+        "status": { "type": "string", "enum": ["met", "partial", "not_met", "uncertain"] },
+        "rationale": { "type": "string" }
+      }
+    },
+    "experienceEvaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "candidateYears", "rationale"],
+      "properties": {
+        "status": { "type": "string", "enum": ["met", "partial", "not_met", "uncertain"] },
+        "candidateYears": { "type": ["number", "null"] },
+        "rationale": { "type": "string" }
+      }
+    },
+    "evidenceExplanations": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "missingQualifications": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "uncertainties": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "aiDecisionNotice": { "type": "string" }
+  }
+}

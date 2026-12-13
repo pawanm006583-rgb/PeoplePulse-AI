@@ -1,0 +1,1928 @@
+[
+  {
+    "resumeId": "RES-001",
+    "employeeId": "EMP-146",
+    "fullName": "Pooja Pawar",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "M.Tech in Data Science",
+        "institution": "Symbiosis Institute of Technology",
+        "graduationYear": "2023"
+      }
+    ],
+    "skills": [
+      "Git",
+      "LLM Evaluation",
+      "Pandas",
+      "SQL",
+      "JSON Schema"
+    ],
+    "workExperience": [
+      {
+        "role": "AI & Prompt Engineer",
+        "company": "DeccanFin Technologies, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2023 - Present",
+        "years": 2.8,
+        "highlights": [
+          "Delivered Data & AI initiatives using Git, LLM Evaluation, Pandas across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Counterfactual Name & Gender Bias Evaluation Harness in Python",
+        "description": "Applied Git and LLM Evaluation in Data & AI delivery."
+      }
+    ],
+    "certifications": [
+      "Google Cloud Digital Leader"
+    ],
+    "resumeText": "Pooja Pawar\nLocation: Pune (Kharadi)\n\nPROFESSIONAL SUMMARY\nAI & Prompt Engineer with 2.8 years of hands-on experience delivering production solutions in Git, LLM Evaluation, Pandas, SQL, JSON Schema.\n\nTECHNICAL SKILLS\n- Git, LLM Evaluation, Pandas, SQL, JSON Schema\n\nWORK EXPERIENCE\nAI & Prompt Engineer | DeccanFin Technologies, Pune (2023 - Present)\n  * Delivered Data & AI initiatives using Git, LLM Evaluation, Pandas across Pune (Kharadi) teams.\n\nPROJECTS\n- Counterfactual Name & Gender Bias Evaluation Harness in Python: Applied Git and LLM Evaluation in Data & AI delivery.\n\nEDUCATION\nM.Tech in Data Science — Symbiosis Institute of Technology (2023)\n\nCERTIFICATIONS\n- Google Cloud Digital Leader"
+  },
+  {
+    "resumeId": "RES-002",
+    "employeeId": "EMP-182",
+    "fullName": "Meera Verma",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "BBA in HR & Analytics",
+        "institution": "Symbiosis Pune",
+        "graduationYear": "2022"
+      }
+    ],
+    "skills": [
+      "ATS Workflows",
+      "HR Analytics",
+      "Excel",
+      "Technical Recruiting"
+    ],
+    "workExperience": [
+      {
+        "role": "PeopleOps Analyst",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2022 - Present",
+        "years": 3.9,
+        "highlights": [
+          "Delivered People Operations initiatives using ATS Workflows, HR Analytics, Excel across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Blind Resume Screening & Bias Mitigation SOP for Pune Hiring",
+        "description": "Applied ATS Workflows and HR Analytics in People Operations delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Meera Verma (Pune (Viman Nagar))\nSkills: ATS Workflows, HR Analytics, Excel, Technical Recruiting\nExperience: PeopleOps Analyst at Kothrud DataWorks Pvt Ltd, Pune [2022 - Present] - Delivered People Operations initiatives using ATS Workflows, HR Analytics, Excel across Pune (Viman Nagar) teams.\nProjects: Blind Resume Screening & Bias Mitigation SOP for Pune Hiring (Applied ATS Workflows and HR Analytics in People Operations delivery.)\nEducation: BBA in HR & Analytics, Symbiosis Pune (2022)"
+  },
+  {
+    "resumeId": "RES-003",
+    "employeeId": "EMP-147",
+    "fullName": "Rohan Subramanian",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "M.Tech in Data Science",
+        "institution": "Symbiosis Institute of Technology",
+        "graduationYear": "2017"
+      }
+    ],
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Git",
+      "Prompt Engineering",
+      "Pandas"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior AI & Prompt Engineer",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Magarpatta)",
+        "duration": "2017 - Present",
+        "years": 8.6,
+        "highlights": [
+          "Delivered Data & AI initiatives using Python, FastAPI, Git across Pune (Magarpatta) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Counterfactual Name & Gender Bias Evaluation Harness in Python",
+        "description": "Applied Python and FastAPI in Data & AI delivery."
+      }
+    ],
+    "certifications": [
+      "Google Cloud Digital Leader"
+    ],
+    "resumeText": "NAME: Rohan Subramanian - Pune (Magarpatta)\nskills -- Python / FastAPI / Git / Prompt Engineering / Pandas\nwork: Senior AI & Prompt Engineer @ Kothrud DataWorks Pvt Ltd, Pune (2017 - Present). Delivered Data & AI initiatives using Python, FastAPI, Git across Pune (Magarpatta) teams.\nprojects: Counterfactual Name & Gender Bias Evaluation Harness in Python - Applied Python and FastAPI in Data & AI delivery.\nedu: M.Tech in Data Science | Symbiosis Institute of Technology 2017\ncerts: Google Cloud Digital Leader"
+  },
+  {
+    "resumeId": "RES-004",
+    "employeeId": "EMP-269",
+    "fullName": "Pallavi Reddy",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.E. in Information Technology",
+        "institution": "PCCOE Pune",
+        "graduationYear": "2024"
+      }
+    ],
+    "skills": [
+      "API Testing",
+      "Pytest",
+      "Selenium",
+      "CI/CD"
+    ],
+    "workExperience": [
+      {
+        "role": "QA Automation Engineer",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2024 - Present",
+        "years": 2.1,
+        "highlights": [
+          "Delivered Quality Assurance initiatives using API Testing, Pytest, Selenium across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Cross-Browser UI Accessibility and Responsive Layout Verifier",
+        "description": "Applied API Testing and Pytest in Quality Assurance delivery."
+      },
+      {
+        "name": "End-to-End Regression Suite for Recruitment SaaS Workflows",
+        "description": "Applied API Testing and Pytest in Quality Assurance delivery."
+      }
+    ],
+    "certifications": [
+      "Postman API Testing Certification"
+    ],
+    "resumeText": "Pallavi Reddy\nLocation: Pune (Kharadi)\n\nPROFESSIONAL SUMMARY\nQA Automation Engineer with 2.1 years of hands-on experience delivering production solutions in API Testing, Pytest, Selenium, CI/CD.\n\nTECHNICAL SKILLS\n- API Testing, Pytest, Selenium, CI/CD\n\nWORK EXPERIENCE\nQA Automation Engineer | Sahyadri Cloud Systems, Pune (2024 - Present)\n  * Delivered Quality Assurance initiatives using API Testing, Pytest, Selenium across Pune (Kharadi) teams.\n\nPROJECTS\n- Cross-Browser UI Accessibility and Responsive Layout Verifier: Applied API Testing and Pytest in Quality Assurance delivery.\n- End-to-End Regression Suite for Recruitment SaaS Workflows: Applied API Testing and Pytest in Quality Assurance delivery.\n\nEDUCATION\nB.E. in Information Technology — PCCOE Pune (2024)\n\nCERTIFICATIONS\n- Postman API Testing Certification"
+  },
+  {
+    "resumeId": "RES-005",
+    "employeeId": "EMP-241",
+    "fullName": "Varun Patil",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "B.E. in Computer Science",
+        "institution": "Pune University",
+        "graduationYear": "2023"
+      }
+    ],
+    "skills": [
+      "User Research",
+      "Tailwind CSS",
+      "Prototyping",
+      "Figma",
+      "Accessibility",
+      "Design Systems"
+    ],
+    "workExperience": [
+      {
+        "role": "UI/UX Designer",
+        "company": "PeoplePulse Labs, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2024 - Present",
+        "years": 2.3,
+        "highlights": [
+          "Delivered Design & UX initiatives using User Research, Tailwind CSS, Prototyping across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Dark Enterprise SaaS Design System & Component Tokens",
+        "description": "Applied User Research and Tailwind CSS in Design & UX delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Varun Patil (Pune (Kharadi))\nSkills: User Research, Tailwind CSS, Prototyping, Figma, Accessibility, Design Systems\nExperience: UI/UX Designer at PeoplePulse Labs, Pune [2024 - Present] - Delivered Design & UX initiatives using User Research, Tailwind CSS, Prototyping across Pune (Kharadi) teams.\nProjects: Dark Enterprise SaaS Design System & Component Tokens (Applied User Research and Tailwind CSS in Design & UX delivery.)\nEducation: B.E. in Computer Science, Pune University (2023)"
+  },
+  {
+    "resumeId": "RES-006",
+    "employeeId": "EMP-238",
+    "fullName": "Ananya Menon",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "M.Tech in Software Systems",
+        "institution": "COEP Technological University",
+        "graduationYear": "2017"
+      }
+    ],
+    "skills": [
+      "PostgreSQL",
+      "REST APIs",
+      "Node.js",
+      "MongoDB",
+      "Express.js"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Backend Engineer",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Baner)",
+        "duration": "2018 - Present",
+        "years": 7.7,
+        "highlights": [
+          "Delivered Engineering initiatives using PostgreSQL, REST APIs, Node.js across Pune (Baner) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Distributed Audit Log Service using Node.js and MongoDB",
+        "description": "Applied PostgreSQL and REST APIs in Engineering delivery."
+      },
+      {
+        "name": "Microservices Rate Limiter and API Gateway Middleware",
+        "description": "Applied PostgreSQL and REST APIs in Engineering delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Ananya Menon - Pune (Baner)\nskills -- PostgreSQL / REST APIs / Node.js / MongoDB / Express.js\nwork: Senior Backend Engineer @ Kothrud DataWorks Pvt Ltd, Pune (2018 - Present). Delivered Engineering initiatives using PostgreSQL, REST APIs, Node.js across Pune (Baner) teams.\nprojects: Distributed Audit Log Service using Node.js and MongoDB - Applied PostgreSQL and REST APIs in Engineering delivery. | Microservices Rate Limiter and API Gateway Middleware - Applied PostgreSQL and REST APIs in Engineering delivery.\nedu: M.Tech in Software Systems | COEP Technological University 2017"
+  },
+  {
+    "resumeId": "RES-007",
+    "employeeId": "EMP-062",
+    "fullName": "Varun Patil",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.Tech in Computer Science",
+        "institution": "MIT-WPU Pune",
+        "graduationYear": "2015"
+      }
+    ],
+    "skills": [
+      "Excel",
+      "Python",
+      "NumPy",
+      "Statistics"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Data Analyst",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2016 - Present",
+        "years": 9.9,
+        "highlights": [
+          "Delivered Data & AI initiatives using Excel, Python, NumPy across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Automated CSV/Excel Candidate Profile Quality Validator",
+        "description": "Applied Excel and Python in Data & AI delivery."
+      },
+      {
+        "name": "Demographic Parity & Selection Delta Reporting Suite",
+        "description": "Applied Excel and Python in Data & AI delivery."
+      }
+    ],
+    "certifications": [
+      "Google Data Analytics Certificate"
+    ],
+    "resumeText": "Varun Patil\nLocation: Pune (Viman Nagar)\n\nPROFESSIONAL SUMMARY\nSenior Data Analyst with 9.9 years of hands-on experience delivering production solutions in Excel, Python, NumPy, Statistics.\n\nTECHNICAL SKILLS\n- Excel, Python, NumPy, Statistics\n\nWORK EXPERIENCE\nSenior Data Analyst | BanerByte Solutions, Pune (2016 - Present)\n  * Delivered Data & AI initiatives using Excel, Python, NumPy across Pune (Viman Nagar) teams.\n\nPROJECTS\n- Automated CSV/Excel Candidate Profile Quality Validator: Applied Excel and Python in Data & AI delivery.\n- Demographic Parity & Selection Delta Reporting Suite: Applied Excel and Python in Data & AI delivery.\n\nEDUCATION\nB.Tech in Computer Science — MIT-WPU Pune (2015)\n\nCERTIFICATIONS\n- Google Data Analytics Certificate"
+  },
+  {
+    "resumeId": "RES-008",
+    "employeeId": "EMP-011",
+    "fullName": "Aditi Kulkarni",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "M.A. in Industrial Psychology",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2023"
+      }
+    ],
+    "skills": [
+      "HR Analytics",
+      "Structured Interviewing",
+      "ATS Workflows",
+      "Excel",
+      "Compliance"
+    ],
+    "workExperience": [
+      {
+        "role": "PeopleOps Analyst",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2023 - Present",
+        "years": 3.4,
+        "highlights": [
+          "Delivered People Operations initiatives using HR Analytics, Structured Interviewing, ATS Workflows across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "300-Employee Skill Taxonomy Standardization Initiative",
+        "description": "Applied HR Analytics and Structured Interviewing in People Operations delivery."
+      }
+    ],
+    "certifications": [
+      "LinkedIn Certified Professional - Recruiter"
+    ],
+    "resumeText": "Aditi Kulkarni (Pune (Kharadi))\nSkills: HR Analytics, Structured Interviewing, ATS Workflows, Excel, Compliance\nExperience: PeopleOps Analyst at Kothrud DataWorks Pvt Ltd, Pune [2023 - Present] - Delivered People Operations initiatives using HR Analytics, Structured Interviewing, ATS Workflows across Pune (Kharadi) teams.\nProjects: 300-Employee Skill Taxonomy Standardization Initiative (Applied HR Analytics and Structured Interviewing in People Operations delivery.)\nEducation: M.A. in Industrial Psychology, Savitribai Phule Pune University (2023)\nCertifications: LinkedIn Certified Professional - Recruiter"
+  },
+  {
+    "resumeId": "RES-009",
+    "employeeId": "EMP-177",
+    "fullName": "Kirti Reddy",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "IIIT Pune",
+        "graduationYear": "2024"
+      }
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "MongoDB",
+      "Git",
+      "Tailwind CSS"
+    ],
+    "workExperience": [
+      {
+        "role": "Associate Full Stack Engineer",
+        "company": "VimanTech Digital, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2025 - Present",
+        "years": 1.3,
+        "highlights": [
+          "Delivered Engineering initiatives using React, TypeScript, MongoDB across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Role-Based Recruiter Review Platform with Audit Trails",
+        "description": "Applied React and TypeScript in Engineering delivery."
+      },
+      {
+        "name": "Automated Resume Parser and Structured JSON Inspector",
+        "description": "Applied React and TypeScript in Engineering delivery."
+      }
+    ],
+    "certifications": [
+      "MongoDB Certified Developer Associate"
+    ],
+    "resumeText": "NAME: Kirti Reddy - Pune (Viman Nagar)\nskills -- React / TypeScript / MongoDB / Git / Tailwind CSS\nwork: Associate Full Stack Engineer @ VimanTech Digital, Pune (2025 - Present). Delivered Engineering initiatives using React, TypeScript, MongoDB across Pune (Viman Nagar) teams.\nprojects: Role-Based Recruiter Review Platform with Audit Trails - Applied React and TypeScript in Engineering delivery. | Automated Resume Parser and Structured JSON Inspector - Applied React and TypeScript in Engineering delivery.\nedu: B.Tech in Information Technology | IIIT Pune 2024\ncerts: MongoDB Certified Developer Associate"
+  },
+  {
+    "resumeId": "RES-010",
+    "employeeId": "EMP-108",
+    "fullName": "Aarav Saxena",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "M.A. in Industrial Psychology",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2017"
+      }
+    ],
+    "skills": [
+      "Technical Recruiting",
+      "Excel",
+      "HR Analytics",
+      "Compliance",
+      "ATS Workflows"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior PeopleOps Analyst",
+        "company": "VimanTech Digital, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2018 - Present",
+        "years": 8.0,
+        "highlights": [
+          "Delivered People Operations initiatives using Technical Recruiting, Excel, HR Analytics across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Recruiter Decision Rationale & Audit Governance Playbook",
+        "description": "Applied Technical Recruiting and Excel in People Operations delivery."
+      }
+    ],
+    "certifications": [
+      "LinkedIn Certified Professional - Recruiter"
+    ],
+    "resumeText": "Aarav Saxena\nLocation: Pune (Kharadi)\n\nPROFESSIONAL SUMMARY\nSenior PeopleOps Analyst with 8.0 years of hands-on experience delivering production solutions in Technical Recruiting, Excel, HR Analytics, Compliance, ATS Workflows.\n\nTECHNICAL SKILLS\n- Technical Recruiting, Excel, HR Analytics, Compliance, ATS Workflows\n\nWORK EXPERIENCE\nSenior PeopleOps Analyst | VimanTech Digital, Pune (2018 - Present)\n  * Delivered People Operations initiatives using Technical Recruiting, Excel, HR Analytics across Pune (Kharadi) teams.\n\nPROJECTS\n- Recruiter Decision Rationale & Audit Governance Playbook: Applied Technical Recruiting and Excel in People Operations delivery.\n\nEDUCATION\nM.A. in Industrial Psychology — Savitribai Phule Pune University (2017)\n\nCERTIFICATIONS\n- LinkedIn Certified Professional - Recruiter"
+  },
+  {
+    "resumeId": "RES-011",
+    "employeeId": "EMP-163",
+    "fullName": "Siddharth Bhat",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "B.E. in Electronics & Telecommunication",
+        "institution": "VIT Pune",
+        "graduationYear": "2021"
+      }
+    ],
+    "skills": [
+      "PRD Writing",
+      "SQL",
+      "Product Analytics",
+      "Agile",
+      "User Research"
+    ],
+    "workExperience": [
+      {
+        "role": "Product Analyst",
+        "company": "VimanTech Digital, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2022 - Present",
+        "years": 4.3,
+        "highlights": [
+          "Delivered Product Management initiatives using PRD Writing, SQL, Product Analytics across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Human-in-the-Loop Recruiter Review Workflow Specification",
+        "description": "Applied PRD Writing and SQL in Product Management delivery."
+      }
+    ],
+    "certifications": [
+      "Pragmatic Institute Product Management"
+    ],
+    "resumeText": "Siddharth Bhat (Pune (Viman Nagar))\nSkills: PRD Writing, SQL, Product Analytics, Agile, User Research\nExperience: Product Analyst at VimanTech Digital, Pune [2022 - Present] - Delivered Product Management initiatives using PRD Writing, SQL, Product Analytics across Pune (Viman Nagar) teams.\nProjects: Human-in-the-Loop Recruiter Review Workflow Specification (Applied PRD Writing and SQL in Product Management delivery.)\nEducation: B.E. in Electronics & Telecommunication, VIT Pune (2021)\nCertifications: Pragmatic Institute Product Management"
+  },
+  {
+    "resumeId": "RES-012",
+    "employeeId": "EMP-059",
+    "fullName": "Meera Malhotra",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "B.E. in Information Technology",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2014"
+      }
+    ],
+    "skills": [
+      "PostgreSQL",
+      "MongoDB",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "Git"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Backend Engineer",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Baner)",
+        "duration": "2015 - Present",
+        "years": 11.0,
+        "highlights": [
+          "Delivered Engineering initiatives using PostgreSQL, MongoDB, REST APIs across Pune (Baner) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Distributed Audit Log Service using Node.js and MongoDB",
+        "description": "Applied PostgreSQL and MongoDB in Engineering delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Meera Malhotra - Pune (Baner)\nskills -- PostgreSQL / MongoDB / REST APIs / Redis / Docker / Git\nwork: Senior Backend Engineer @ BanerByte Solutions, Pune (2015 - Present). Delivered Engineering initiatives using PostgreSQL, MongoDB, REST APIs across Pune (Baner) teams.\nprojects: Distributed Audit Log Service using Node.js and MongoDB - Applied PostgreSQL and MongoDB in Engineering delivery.\nedu: B.E. in Information Technology | Savitribai Phule Pune University 2014"
+  },
+  {
+    "resumeId": "RES-013",
+    "employeeId": "EMP-026",
+    "fullName": "Harsh Agarwal",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "M.A. in Industrial Psychology",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2015"
+      }
+    ],
+    "skills": [
+      "Structured Interviewing",
+      "ATS Workflows",
+      "Technical Recruiting",
+      "Compliance"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior PeopleOps Analyst",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2016 - Present",
+        "years": 10.4,
+        "highlights": [
+          "Delivered People Operations initiatives using Structured Interviewing, ATS Workflows, Technical Recruiting across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Recruiter Decision Rationale & Audit Governance Playbook",
+        "description": "Applied Structured Interviewing and ATS Workflows in People Operations delivery."
+      }
+    ],
+    "certifications": [
+      "SHRM Certified Professional (SHRM-CP)"
+    ],
+    "resumeText": "Harsh Agarwal\nLocation: Pune (Kharadi)\n\nPROFESSIONAL SUMMARY\nSenior PeopleOps Analyst with 10.4 years of hands-on experience delivering production solutions in Structured Interviewing, ATS Workflows, Technical Recruiting, Compliance.\n\nTECHNICAL SKILLS\n- Structured Interviewing, ATS Workflows, Technical Recruiting, Compliance\n\nWORK EXPERIENCE\nSenior PeopleOps Analyst | Kothrud DataWorks Pvt Ltd, Pune (2016 - Present)\n  * Delivered People Operations initiatives using Structured Interviewing, ATS Workflows, Technical Recruiting across Pune (Kharadi) teams.\n\nPROJECTS\n- Recruiter Decision Rationale & Audit Governance Playbook: Applied Structured Interviewing and ATS Workflows in People Operations delivery.\n\nEDUCATION\nM.A. in Industrial Psychology — Savitribai Phule Pune University (2015)\n\nCERTIFICATIONS\n- SHRM Certified Professional (SHRM-CP)"
+  },
+  {
+    "resumeId": "RES-014",
+    "employeeId": "EMP-005",
+    "fullName": "Mrunal Chatterjee",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "MBA in IT & Systems",
+        "institution": "Symbiosis Pune",
+        "graduationYear": "2020"
+      }
+    ],
+    "skills": [
+      "PRD Writing",
+      "User Research",
+      "Product Analytics",
+      "Jira"
+    ],
+    "workExperience": [
+      {
+        "role": "Product Analyst",
+        "company": "PeoplePulse Labs, Pune",
+        "location": "Pune (Magarpatta)",
+        "duration": "2021 - Present",
+        "years": 5.4,
+        "highlights": [
+          "Delivered Product Management initiatives using PRD Writing, User Research, Product Analytics across Pune (Magarpatta) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Time-to-Shortlist Funnel Telemetry and Bottleneck Study",
+        "description": "Applied PRD Writing and User Research in Product Management delivery."
+      },
+      {
+        "name": "AI Transparency & Explainability UX Requirements Framework",
+        "description": "Applied PRD Writing and User Research in Product Management delivery."
+      }
+    ],
+    "certifications": [
+      "Pragmatic Institute Product Management"
+    ],
+    "resumeText": "Mrunal Chatterjee (Pune (Magarpatta))\nSkills: PRD Writing, User Research, Product Analytics, Jira\nExperience: Product Analyst at PeoplePulse Labs, Pune [2021 - Present] - Delivered Product Management initiatives using PRD Writing, User Research, Product Analytics across Pune (Magarpatta) teams.\nProjects: Time-to-Shortlist Funnel Telemetry and Bottleneck Study (Applied PRD Writing and User Research in Product Management delivery.); AI Transparency & Explainability UX Requirements Framework (Applied PRD Writing and User Research in Product Management delivery.)\nEducation: MBA in IT & Systems, Symbiosis Pune (2020)\nCertifications: Pragmatic Institute Product Management"
+  },
+  {
+    "resumeId": "RES-015",
+    "employeeId": "EMP-030",
+    "fullName": "Kirti Agarwal",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "IIIT Pune",
+        "graduationYear": "2016"
+      }
+    ],
+    "skills": [
+      "Tailwind CSS",
+      "React",
+      "Docker",
+      "TypeScript"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Full Stack Engineer",
+        "company": "PeoplePulse Labs, Pune",
+        "location": "Pune (Baner)",
+        "duration": "2016 - Present",
+        "years": 9.7,
+        "highlights": [
+          "Delivered Engineering initiatives using Tailwind CSS, React, Docker across Pune (Baner) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Role-Based Recruiter Review Platform with Audit Trails",
+        "description": "Applied Tailwind CSS and React in Engineering delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Kirti Agarwal - Pune (Baner)\nskills -- Tailwind CSS / React / Docker / TypeScript\nwork: Senior Full Stack Engineer @ PeoplePulse Labs, Pune (2016 - Present). Delivered Engineering initiatives using Tailwind CSS, React, Docker across Pune (Baner) teams.\nprojects: Role-Based Recruiter Review Platform with Audit Trails - Applied Tailwind CSS and React in Engineering delivery.\nedu: B.Tech in Information Technology | IIIT Pune 2016"
+  },
+  {
+    "resumeId": "RES-016",
+    "employeeId": "EMP-053",
+    "fullName": "Harsh Patil",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.E. in Electronics & Telecommunication",
+        "institution": "VIT Pune",
+        "graduationYear": "2024"
+      }
+    ],
+    "skills": [
+      "PRD Writing",
+      "SQL",
+      "Agile",
+      "Product Analytics",
+      "Jira"
+    ],
+    "workExperience": [
+      {
+        "role": "Associate Product Analyst",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Hinjewadi)",
+        "duration": "2025 - Present",
+        "years": 1.3,
+        "highlights": [
+          "Delivered Product Management initiatives using PRD Writing, SQL, Agile across Pune (Hinjewadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Human-in-the-Loop Recruiter Review Workflow Specification",
+        "description": "Applied PRD Writing and SQL in Product Management delivery."
+      },
+      {
+        "name": "Time-to-Shortlist Funnel Telemetry and Bottleneck Study",
+        "description": "Applied PRD Writing and SQL in Product Management delivery."
+      }
+    ],
+    "certifications": [
+      "Pragmatic Institute Product Management"
+    ],
+    "resumeText": "Harsh Patil\nLocation: Pune (Hinjewadi)\n\nPROFESSIONAL SUMMARY\nAssociate Product Analyst with 1.3 years of hands-on experience delivering production solutions in PRD Writing, SQL, Agile, Product Analytics, Jira.\n\nTECHNICAL SKILLS\n- PRD Writing, SQL, Agile, Product Analytics, Jira\n\nWORK EXPERIENCE\nAssociate Product Analyst | Sahyadri Cloud Systems, Pune (2025 - Present)\n  * Delivered Product Management initiatives using PRD Writing, SQL, Agile across Pune (Hinjewadi) teams.\n\nPROJECTS\n- Human-in-the-Loop Recruiter Review Workflow Specification: Applied PRD Writing and SQL in Product Management delivery.\n- Time-to-Shortlist Funnel Telemetry and Bottleneck Study: Applied PRD Writing and SQL in Product Management delivery.\n\nEDUCATION\nB.E. in Electronics & Telecommunication — VIT Pune (2024)\n\nCERTIFICATIONS\n- Pragmatic Institute Product Management"
+  },
+  {
+    "resumeId": "RES-017",
+    "employeeId": "EMP-180",
+    "fullName": "Siddharth Singh",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "M.A. in Industrial Psychology",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2019"
+      }
+    ],
+    "skills": [
+      "Technical Recruiting",
+      "Excel",
+      "Structured Interviewing",
+      "Compliance",
+      "HR Analytics"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior PeopleOps Analyst",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2020 - Present",
+        "years": 6.3,
+        "highlights": [
+          "Delivered People Operations initiatives using Technical Recruiting, Excel, Structured Interviewing across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "300-Employee Skill Taxonomy Standardization Initiative",
+        "description": "Applied Technical Recruiting and Excel in People Operations delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Siddharth Singh (Pune (Kharadi))\nSkills: Technical Recruiting, Excel, Structured Interviewing, Compliance, HR Analytics\nExperience: Senior PeopleOps Analyst at Sahyadri Cloud Systems, Pune [2020 - Present] - Delivered People Operations initiatives using Technical Recruiting, Excel, Structured Interviewing across Pune (Kharadi) teams.\nProjects: 300-Employee Skill Taxonomy Standardization Initiative (Applied Technical Recruiting and Excel in People Operations delivery.)\nEducation: M.A. in Industrial Psychology, Savitribai Phule Pune University (2019)"
+  },
+  {
+    "resumeId": "RES-018",
+    "employeeId": "EMP-264",
+    "fullName": "Mrunal Menon",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "VIT Pune",
+        "graduationYear": "2016"
+      }
+    ],
+    "skills": [
+      "HTML5",
+      "TypeScript",
+      "React Router",
+      "Recharts",
+      "React"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Frontend Engineer",
+        "company": "PeoplePulse Labs, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2016 - Present",
+        "years": 10.0,
+        "highlights": [
+          "Delivered Engineering initiatives using HTML5, TypeScript, React Router across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Dark SaaS Analytics Dashboard in React and Recharts",
+        "description": "Applied HTML5 and TypeScript in Engineering delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Mrunal Menon - Pune (Kharadi)\nskills -- HTML5 / TypeScript / React Router / Recharts / React\nwork: Senior Frontend Engineer @ PeoplePulse Labs, Pune (2016 - Present). Delivered Engineering initiatives using HTML5, TypeScript, React Router across Pune (Kharadi) teams.\nprojects: Dark SaaS Analytics Dashboard in React and Recharts - Applied HTML5 and TypeScript in Engineering delivery.\nedu: B.Tech in Information Technology | VIT Pune 2016"
+  },
+  {
+    "resumeId": "RES-019",
+    "employeeId": "EMP-019",
+    "fullName": "Nitin Rao",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.E. in Computer Science",
+        "institution": "Pune University",
+        "graduationYear": "2019"
+      }
+    ],
+    "skills": [
+      "Accessibility",
+      "Tailwind CSS",
+      "Prototyping",
+      "Figma"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior UI/UX Designer",
+        "company": "PeoplePulse Labs, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2020 - Present",
+        "years": 5.6,
+        "highlights": [
+          "Delivered Design & UX initiatives using Accessibility, Tailwind CSS, Prototyping across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Bias Comparison Diff Viewer & Evidence Highlighting UX",
+        "description": "Applied Accessibility and Tailwind CSS in Design & UX delivery."
+      }
+    ],
+    "certifications": [
+      "Google UX Design Certificate"
+    ],
+    "resumeText": "Nitin Rao\nLocation: Pune (Viman Nagar)\n\nPROFESSIONAL SUMMARY\nSenior UI/UX Designer with 5.6 years of hands-on experience delivering production solutions in Accessibility, Tailwind CSS, Prototyping, Figma.\n\nTECHNICAL SKILLS\n- Accessibility, Tailwind CSS, Prototyping, Figma\n\nWORK EXPERIENCE\nSenior UI/UX Designer | PeoplePulse Labs, Pune (2020 - Present)\n  * Delivered Design & UX initiatives using Accessibility, Tailwind CSS, Prototyping across Pune (Viman Nagar) teams.\n\nPROJECTS\n- Bias Comparison Diff Viewer & Evidence Highlighting UX: Applied Accessibility and Tailwind CSS in Design & UX delivery.\n\nEDUCATION\nB.E. in Computer Science — Pune University (2019)\n\nCERTIFICATIONS\n- Google UX Design Certificate"
+  },
+  {
+    "resumeId": "RES-020",
+    "employeeId": "EMP-140",
+    "fullName": "Aishwarya Verma",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "B.Tech in Artificial Intelligence & Data Science",
+        "institution": "VIT Pune",
+        "graduationYear": "2020"
+      }
+    ],
+    "skills": [
+      "SQL",
+      "LLM Evaluation",
+      "JSON Schema",
+      "Prompt Engineering"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior AI & Prompt Engineer",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2020 - Present",
+        "years": 5.5,
+        "highlights": [
+          "Delivered Data & AI initiatives using SQL, LLM Evaluation, JSON Schema across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Counterfactual Name & Gender Bias Evaluation Harness in Python",
+        "description": "Applied SQL and LLM Evaluation in Data & AI delivery."
+      },
+      {
+        "name": "10-Run Prompt Reliability and Schema Adherence Benchmark",
+        "description": "Applied SQL and LLM Evaluation in Data & AI delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Aishwarya Verma (Pune (Viman Nagar))\nSkills: SQL, LLM Evaluation, JSON Schema, Prompt Engineering\nExperience: Senior AI & Prompt Engineer at Sahyadri Cloud Systems, Pune [2020 - Present] - Delivered Data & AI initiatives using SQL, LLM Evaluation, JSON Schema across Pune (Viman Nagar) teams.\nProjects: Counterfactual Name & Gender Bias Evaluation Harness in Python (Applied SQL and LLM Evaluation in Data & AI delivery.); 10-Run Prompt Reliability and Schema Adherence Benchmark (Applied SQL and LLM Evaluation in Data & AI delivery.)\nEducation: B.Tech in Artificial Intelligence & Data Science, VIT Pune (2020)"
+  },
+  {
+    "resumeId": "RES-021",
+    "employeeId": "EMP-035",
+    "fullName": "Tanvi Iyer",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "BBA in HR & Analytics",
+        "institution": "Symbiosis Pune",
+        "graduationYear": "2020"
+      }
+    ],
+    "skills": [
+      "Structured Interviewing",
+      "HR Analytics",
+      "Excel",
+      "Compliance"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior PeopleOps Analyst",
+        "company": "DeccanFin Technologies, Pune",
+        "location": "Pune (Hinjewadi)",
+        "duration": "2020 - Present",
+        "years": 6.2,
+        "highlights": [
+          "Delivered People Operations initiatives using Structured Interviewing, HR Analytics, Excel across Pune (Hinjewadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Blind Resume Screening & Bias Mitigation SOP for Pune Hiring",
+        "description": "Applied Structured Interviewing and HR Analytics in People Operations delivery."
+      },
+      {
+        "name": "300-Employee Skill Taxonomy Standardization Initiative",
+        "description": "Applied Structured Interviewing and HR Analytics in People Operations delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Tanvi Iyer - Pune (Hinjewadi)\nskills -- Structured Interviewing / HR Analytics / Excel / Compliance\nwork: Senior PeopleOps Analyst @ DeccanFin Technologies, Pune (2020 - Present). Delivered People Operations initiatives using Structured Interviewing, HR Analytics, Excel across Pune (Hinjewadi) teams.\nprojects: Blind Resume Screening & Bias Mitigation SOP for Pune Hiring - Applied Structured Interviewing and HR Analytics in People Operations delivery. | 300-Employee Skill Taxonomy Standardization Initiative - Applied Structured Interviewing and HR Analytics in People Operations delivery.\nedu: BBA in HR & Analytics | Symbiosis Pune 2020"
+  },
+  {
+    "resumeId": "RES-022",
+    "employeeId": "EMP-068",
+    "fullName": "Akshay Bansal",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "MBA in IT & Systems",
+        "institution": "Symbiosis Pune",
+        "graduationYear": "2022"
+      }
+    ],
+    "skills": [
+      "User Research",
+      "Agile",
+      "Product Analytics",
+      "PRD Writing"
+    ],
+    "workExperience": [
+      {
+        "role": "Product Analyst",
+        "company": "VimanTech Digital, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2022 - Present",
+        "years": 4.2,
+        "highlights": [
+          "Delivered Product Management initiatives using User Research, Agile, Product Analytics across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Human-in-the-Loop Recruiter Review Workflow Specification",
+        "description": "Applied User Research and Agile in Product Management delivery."
+      },
+      {
+        "name": "Time-to-Shortlist Funnel Telemetry and Bottleneck Study",
+        "description": "Applied User Research and Agile in Product Management delivery."
+      }
+    ],
+    "certifications": [
+      "Certified Scrum Product Owner (CSPO)"
+    ],
+    "resumeText": "Akshay Bansal\nLocation: Pune (Viman Nagar)\n\nPROFESSIONAL SUMMARY\nProduct Analyst with 4.2 years of hands-on experience delivering production solutions in User Research, Agile, Product Analytics, PRD Writing.\n\nTECHNICAL SKILLS\n- User Research, Agile, Product Analytics, PRD Writing\n\nWORK EXPERIENCE\nProduct Analyst | VimanTech Digital, Pune (2022 - Present)\n  * Delivered Product Management initiatives using User Research, Agile, Product Analytics across Pune (Viman Nagar) teams.\n\nPROJECTS\n- Human-in-the-Loop Recruiter Review Workflow Specification: Applied User Research and Agile in Product Management delivery.\n- Time-to-Shortlist Funnel Telemetry and Bottleneck Study: Applied User Research and Agile in Product Management delivery.\n\nEDUCATION\nMBA in IT & Systems — Symbiosis Pune (2022)\n\nCERTIFICATIONS\n- Certified Scrum Product Owner (CSPO)"
+  },
+  {
+    "resumeId": "RES-023",
+    "employeeId": "EMP-006",
+    "fullName": "Diya Subramanian",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "B.Des in User Experience Design",
+        "institution": "MIT Institute of Design Pune",
+        "graduationYear": "2015"
+      }
+    ],
+    "skills": [
+      "Tailwind CSS",
+      "Design Systems",
+      "User Research",
+      "Prototyping",
+      "Accessibility"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior UI/UX Designer",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2015 - Present",
+        "years": 11.1,
+        "highlights": [
+          "Delivered Design & UX initiatives using Tailwind CSS, Design Systems, User Research across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Responsive Recruiter Decision Queue Interface",
+        "description": "Applied Tailwind CSS and Design Systems in Design & UX delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Diya Subramanian (Pune (Viman Nagar))\nSkills: Tailwind CSS, Design Systems, User Research, Prototyping, Accessibility\nExperience: Senior UI/UX Designer at BanerByte Solutions, Pune [2015 - Present] - Delivered Design & UX initiatives using Tailwind CSS, Design Systems, User Research across Pune (Viman Nagar) teams.\nProjects: Responsive Recruiter Decision Queue Interface (Applied Tailwind CSS and Design Systems in Design & UX delivery.)\nEducation: B.Des in User Experience Design, MIT Institute of Design Pune (2015)"
+  },
+  {
+    "resumeId": "RES-024",
+    "employeeId": "EMP-284",
+    "fullName": "Pooja Kamble",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "B.E. in Computer Engineering",
+        "institution": "MIT-WPU Pune",
+        "graduationYear": "2023"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "HTML5",
+      "React",
+      "Vite"
+    ],
+    "workExperience": [
+      {
+        "role": "Frontend Engineer",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Hinjewadi)",
+        "duration": "2023 - Present",
+        "years": 3.0,
+        "highlights": [
+          "Delivered Engineering initiatives using TypeScript, HTML5, React across Pune (Hinjewadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Dark SaaS Analytics Dashboard in React and Recharts",
+        "description": "Applied TypeScript and HTML5 in Engineering delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Pooja Kamble - Pune (Hinjewadi)\nskills -- TypeScript / HTML5 / React / Vite\nwork: Frontend Engineer @ BanerByte Solutions, Pune (2023 - Present). Delivered Engineering initiatives using TypeScript, HTML5, React across Pune (Hinjewadi) teams.\nprojects: Dark SaaS Analytics Dashboard in React and Recharts - Applied TypeScript and HTML5 in Engineering delivery.\nedu: B.E. in Computer Engineering | MIT-WPU Pune 2023"
+  },
+  {
+    "resumeId": "RES-025",
+    "employeeId": "EMP-300",
+    "fullName": "Meera Kapoor",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "M.Tech in Data Science",
+        "institution": "Symbiosis Institute of Technology",
+        "graduationYear": "2016"
+      }
+    ],
+    "skills": [
+      "FastAPI",
+      "SQL",
+      "JSON Schema",
+      "Prompt Engineering",
+      "Python"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior AI & Prompt Engineer",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2017 - Present",
+        "years": 8.9,
+        "highlights": [
+          "Delivered Data & AI initiatives using FastAPI, SQL, JSON Schema across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Grounded Resume Extraction Pipeline with Evidence Verification",
+        "description": "Applied FastAPI and SQL in Data & AI delivery."
+      },
+      {
+        "name": "Counterfactual Name & Gender Bias Evaluation Harness in Python",
+        "description": "Applied FastAPI and SQL in Data & AI delivery."
+      }
+    ],
+    "certifications": [
+      "Google Cloud Digital Leader"
+    ],
+    "resumeText": "Meera Kapoor\nLocation: Pune (Viman Nagar)\n\nPROFESSIONAL SUMMARY\nSenior AI & Prompt Engineer with 8.9 years of hands-on experience delivering production solutions in FastAPI, SQL, JSON Schema, Prompt Engineering, Python.\n\nTECHNICAL SKILLS\n- FastAPI, SQL, JSON Schema, Prompt Engineering, Python\n\nWORK EXPERIENCE\nSenior AI & Prompt Engineer | Kothrud DataWorks Pvt Ltd, Pune (2017 - Present)\n  * Delivered Data & AI initiatives using FastAPI, SQL, JSON Schema across Pune (Viman Nagar) teams.\n\nPROJECTS\n- Grounded Resume Extraction Pipeline with Evidence Verification: Applied FastAPI and SQL in Data & AI delivery.\n- Counterfactual Name & Gender Bias Evaluation Harness in Python: Applied FastAPI and SQL in Data & AI delivery.\n\nEDUCATION\nM.Tech in Data Science — Symbiosis Institute of Technology (2016)\n\nCERTIFICATIONS\n- Google Cloud Digital Leader"
+  },
+  {
+    "resumeId": "RES-026",
+    "employeeId": "EMP-214",
+    "fullName": "Sonal Tiwari",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "M.Tech in Software Systems",
+        "institution": "COEP Technological University",
+        "graduationYear": "2017"
+      }
+    ],
+    "skills": [
+      "Docker",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Backend Engineer",
+        "company": "VimanTech Digital, Pune",
+        "location": "Pune (Baner)",
+        "duration": "2017 - Present",
+        "years": 8.8,
+        "highlights": [
+          "Delivered Engineering initiatives using Docker, Node.js, Express.js across Pune (Baner) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Distributed Audit Log Service using Node.js and MongoDB",
+        "description": "Applied Docker and Node.js in Engineering delivery."
+      },
+      {
+        "name": "Microservices Rate Limiter and API Gateway Middleware",
+        "description": "Applied Docker and Node.js in Engineering delivery."
+      }
+    ],
+    "certifications": [
+      "Docker Certified Associate"
+    ],
+    "resumeText": "Sonal Tiwari (Pune (Baner))\nSkills: Docker, Node.js, Express.js, MongoDB\nExperience: Senior Backend Engineer at VimanTech Digital, Pune [2017 - Present] - Delivered Engineering initiatives using Docker, Node.js, Express.js across Pune (Baner) teams.\nProjects: Distributed Audit Log Service using Node.js and MongoDB (Applied Docker and Node.js in Engineering delivery.); Microservices Rate Limiter and API Gateway Middleware (Applied Docker and Node.js in Engineering delivery.)\nEducation: M.Tech in Software Systems, COEP Technological University (2017)\nCertifications: Docker Certified Associate"
+  },
+  {
+    "resumeId": "RES-027",
+    "employeeId": "EMP-037",
+    "fullName": "Saurabh Reddy",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "M.A. in Industrial Psychology",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2023"
+      }
+    ],
+    "skills": [
+      "Excel",
+      "ATS Workflows",
+      "Technical Recruiting",
+      "Compliance",
+      "HR Analytics"
+    ],
+    "workExperience": [
+      {
+        "role": "PeopleOps Analyst",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Baner)",
+        "duration": "2023 - Present",
+        "years": 2.6,
+        "highlights": [
+          "Delivered People Operations initiatives using Excel, ATS Workflows, Technical Recruiting across Pune (Baner) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Recruiter Decision Rationale & Audit Governance Playbook",
+        "description": "Applied Excel and ATS Workflows in People Operations delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Saurabh Reddy - Pune (Baner)\nskills -- Excel / ATS Workflows / Technical Recruiting / Compliance / HR Analytics\nwork: PeopleOps Analyst @ BanerByte Solutions, Pune (2023 - Present). Delivered People Operations initiatives using Excel, ATS Workflows, Technical Recruiting across Pune (Baner) teams.\nprojects: Recruiter Decision Rationale & Audit Governance Playbook - Applied Excel and ATS Workflows in People Operations delivery.\nedu: M.A. in Industrial Psychology | Savitribai Phule Pune University 2023"
+  },
+  {
+    "resumeId": "RES-028",
+    "employeeId": "EMP-175",
+    "fullName": "Neha Chatterjee",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.E. in Information Technology",
+        "institution": "PCCOE Pune",
+        "graduationYear": "2014"
+      }
+    ],
+    "skills": [
+      "Playwright",
+      "API Testing",
+      "Git",
+      "Pytest",
+      "Selenium"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior QA Automation Engineer",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Hinjewadi)",
+        "duration": "2015 - Present",
+        "years": 10.9,
+        "highlights": [
+          "Delivered Quality Assurance initiatives using Playwright, API Testing, Git across Pune (Hinjewadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Automated REST API Contract & Zod Schema Validation Harness",
+        "description": "Applied Playwright and API Testing in Quality Assurance delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Neha Chatterjee\nLocation: Pune (Hinjewadi)\n\nPROFESSIONAL SUMMARY\nSenior QA Automation Engineer with 10.9 years of hands-on experience delivering production solutions in Playwright, API Testing, Git, Pytest, Selenium.\n\nTECHNICAL SKILLS\n- Playwright, API Testing, Git, Pytest, Selenium\n\nWORK EXPERIENCE\nSenior QA Automation Engineer | BanerByte Solutions, Pune (2015 - Present)\n  * Delivered Quality Assurance initiatives using Playwright, API Testing, Git across Pune (Hinjewadi) teams.\n\nPROJECTS\n- Automated REST API Contract & Zod Schema Validation Harness: Applied Playwright and API Testing in Quality Assurance delivery.\n\nEDUCATION\nB.E. in Information Technology — PCCOE Pune (2014)"
+  },
+  {
+    "resumeId": "RES-029",
+    "employeeId": "EMP-058",
+    "fullName": "Zoya Shinde",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "B.Tech in Computer Engineering",
+        "institution": "Sinhgad College Pune",
+        "graduationYear": "2018"
+      }
+    ],
+    "skills": [
+      "CI/CD",
+      "Postman",
+      "Selenium",
+      "Git"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior QA Automation Engineer",
+        "company": "VimanTech Digital, Pune",
+        "location": "Pune (Hinjewadi)",
+        "duration": "2018 - Present",
+        "years": 8.2,
+        "highlights": [
+          "Delivered Quality Assurance initiatives using CI/CD, Postman, Selenium across Pune (Hinjewadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Automated REST API Contract & Zod Schema Validation Harness",
+        "description": "Applied CI/CD and Postman in Quality Assurance delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Zoya Shinde (Pune (Hinjewadi))\nSkills: CI/CD, Postman, Selenium, Git\nExperience: Senior QA Automation Engineer at VimanTech Digital, Pune [2018 - Present] - Delivered Quality Assurance initiatives using CI/CD, Postman, Selenium across Pune (Hinjewadi) teams.\nProjects: Automated REST API Contract & Zod Schema Validation Harness (Applied CI/CD and Postman in Quality Assurance delivery.)\nEducation: B.Tech in Computer Engineering, Sinhgad College Pune (2018)"
+  },
+  {
+    "resumeId": "RES-030",
+    "employeeId": "EMP-118",
+    "fullName": "Bhavna Subramanian",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "MBA in IT & Systems",
+        "institution": "Symbiosis Pune",
+        "graduationYear": "2018"
+      }
+    ],
+    "skills": [
+      "Agile",
+      "Jira",
+      "A/B Testing",
+      "PRD Writing",
+      "Product Analytics"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Product Analyst",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Magarpatta)",
+        "duration": "2019 - Present",
+        "years": 6.6,
+        "highlights": [
+          "Delivered Product Management initiatives using Agile, Jira, A/B Testing across Pune (Magarpatta) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Transparency & Explainability UX Requirements Framework",
+        "description": "Applied Agile and Jira in Product Management delivery."
+      },
+      {
+        "name": "Time-to-Shortlist Funnel Telemetry and Bottleneck Study",
+        "description": "Applied Agile and Jira in Product Management delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Bhavna Subramanian - Pune (Magarpatta)\nskills -- Agile / Jira / A/B Testing / PRD Writing / Product Analytics\nwork: Senior Product Analyst @ Sahyadri Cloud Systems, Pune (2019 - Present). Delivered Product Management initiatives using Agile, Jira, A/B Testing across Pune (Magarpatta) teams.\nprojects: AI Transparency & Explainability UX Requirements Framework - Applied Agile and Jira in Product Management delivery. | Time-to-Shortlist Funnel Telemetry and Bottleneck Study - Applied Agile and Jira in Product Management delivery.\nedu: MBA in IT & Systems | Symbiosis Pune 2018"
+  },
+  {
+    "resumeId": "RES-031",
+    "employeeId": "EMP-008",
+    "fullName": "Meera Patil",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "IIIT Pune",
+        "graduationYear": "2017"
+      }
+    ],
+    "skills": [
+      "MongoDB",
+      "TypeScript",
+      "Node.js",
+      "Tailwind CSS",
+      "Git",
+      "Express.js"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Full Stack Engineer",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Baner)",
+        "duration": "2017 - Present",
+        "years": 8.7,
+        "highlights": [
+          "Delivered Engineering initiatives using MongoDB, TypeScript, Node.js across Pune (Baner) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Automated Resume Parser and Structured JSON Inspector",
+        "description": "Applied MongoDB and TypeScript in Engineering delivery."
+      },
+      {
+        "name": "End-to-End Job Requisition and Applicant Tracking Portal",
+        "description": "Applied MongoDB and TypeScript in Engineering delivery."
+      }
+    ],
+    "certifications": [
+      "MongoDB Certified Developer Associate"
+    ],
+    "resumeText": "Meera Patil\nLocation: Pune (Baner)\n\nPROFESSIONAL SUMMARY\nSenior Full Stack Engineer with 8.7 years of hands-on experience delivering production solutions in MongoDB, TypeScript, Node.js, Tailwind CSS, Git, Express.js.\n\nTECHNICAL SKILLS\n- MongoDB, TypeScript, Node.js, Tailwind CSS, Git, Express.js\n\nWORK EXPERIENCE\nSenior Full Stack Engineer | Sahyadri Cloud Systems, Pune (2017 - Present)\n  * Delivered Engineering initiatives using MongoDB, TypeScript, Node.js across Pune (Baner) teams.\n\nPROJECTS\n- Automated Resume Parser and Structured JSON Inspector: Applied MongoDB and TypeScript in Engineering delivery.\n- End-to-End Job Requisition and Applicant Tracking Portal: Applied MongoDB and TypeScript in Engineering delivery.\n\nEDUCATION\nB.Tech in Information Technology — IIIT Pune (2017)\n\nCERTIFICATIONS\n- MongoDB Certified Developer Associate"
+  },
+  {
+    "resumeId": "RES-032",
+    "employeeId": "EMP-098",
+    "fullName": "Kavya Malhotra",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2016"
+      }
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "HTML5",
+      "Recharts",
+      "JavaScript",
+      "React Router"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Frontend Engineer",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2016 - Present",
+        "years": 10.3,
+        "highlights": [
+          "Delivered Engineering initiatives using React, TypeScript, HTML5 across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Accessible Multi-Step Recruitment Workflow Component Library",
+        "description": "Applied React and TypeScript in Engineering delivery."
+      }
+    ],
+    "certifications": [
+      "W3C Web Accessibility Specialist"
+    ],
+    "resumeText": "Kavya Malhotra (Pune (Kharadi))\nSkills: React, TypeScript, HTML5, Recharts, JavaScript, React Router\nExperience: Senior Frontend Engineer at Sahyadri Cloud Systems, Pune [2016 - Present] - Delivered Engineering initiatives using React, TypeScript, HTML5 across Pune (Kharadi) teams.\nProjects: Accessible Multi-Step Recruitment Workflow Component Library (Applied React and TypeScript in Engineering delivery.)\nEducation: MCA, Savitribai Phule Pune University (2016)\nCertifications: W3C Web Accessibility Specialist"
+  },
+  {
+    "resumeId": "RES-033",
+    "employeeId": "EMP-215",
+    "fullName": "Pooja Reddy",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "B.Des in User Experience Design",
+        "institution": "MIT Institute of Design Pune",
+        "graduationYear": "2025"
+      }
+    ],
+    "skills": [
+      "Design Systems",
+      "Prototyping",
+      "User Research",
+      "Tailwind CSS"
+    ],
+    "workExperience": [
+      {
+        "role": "Associate UI/UX Designer",
+        "company": "VimanTech Digital, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2025 - Present",
+        "years": 1.4,
+        "highlights": [
+          "Delivered Design & UX initiatives using Design Systems, Prototyping, User Research across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Bias Comparison Diff Viewer & Evidence Highlighting UX",
+        "description": "Applied Design Systems and Prototyping in Design & UX delivery."
+      },
+      {
+        "name": "Responsive Recruiter Decision Queue Interface",
+        "description": "Applied Design Systems and Prototyping in Design & UX delivery."
+      }
+    ],
+    "certifications": [
+      "NN/g UX Certification"
+    ],
+    "resumeText": "NAME: Pooja Reddy - Pune (Kharadi)\nskills -- Design Systems / Prototyping / User Research / Tailwind CSS\nwork: Associate UI/UX Designer @ VimanTech Digital, Pune (2025 - Present). Delivered Design & UX initiatives using Design Systems, Prototyping, User Research across Pune (Kharadi) teams.\nprojects: Bias Comparison Diff Viewer & Evidence Highlighting UX - Applied Design Systems and Prototyping in Design & UX delivery. | Responsive Recruiter Decision Queue Interface - Applied Design Systems and Prototyping in Design & UX delivery.\nedu: B.Des in User Experience Design | MIT Institute of Design Pune 2025\ncerts: NN/g UX Certification"
+  },
+  {
+    "resumeId": "RES-034",
+    "employeeId": "EMP-276",
+    "fullName": "Nandini Rao",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "IIIT Pune",
+        "graduationYear": "2021"
+      }
+    ],
+    "skills": [
+      "MongoDB",
+      "Tailwind CSS",
+      "Express.js",
+      "Docker",
+      "Node.js",
+      "React"
+    ],
+    "workExperience": [
+      {
+        "role": "Full Stack Engineer",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Magarpatta)",
+        "duration": "2022 - Present",
+        "years": 3.8,
+        "highlights": [
+          "Delivered Engineering initiatives using MongoDB, Tailwind CSS, Express.js across Pune (Magarpatta) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "End-to-End Job Requisition and Applicant Tracking Portal",
+        "description": "Applied MongoDB and Tailwind CSS in Engineering delivery."
+      }
+    ],
+    "certifications": [
+      "MongoDB Certified Developer Associate"
+    ],
+    "resumeText": "Nandini Rao\nLocation: Pune (Magarpatta)\n\nPROFESSIONAL SUMMARY\nFull Stack Engineer with 3.8 years of hands-on experience delivering production solutions in MongoDB, Tailwind CSS, Express.js, Docker, Node.js, React.\n\nTECHNICAL SKILLS\n- MongoDB, Tailwind CSS, Express.js, Docker, Node.js, React\n\nWORK EXPERIENCE\nFull Stack Engineer | BanerByte Solutions, Pune (2022 - Present)\n  * Delivered Engineering initiatives using MongoDB, Tailwind CSS, Express.js across Pune (Magarpatta) teams.\n\nPROJECTS\n- End-to-End Job Requisition and Applicant Tracking Portal: Applied MongoDB and Tailwind CSS in Engineering delivery.\n\nEDUCATION\nB.Tech in Information Technology — IIIT Pune (2021)\n\nCERTIFICATIONS\n- MongoDB Certified Developer Associate"
+  },
+  {
+    "resumeId": "RES-035",
+    "employeeId": "EMP-261",
+    "fullName": "Yash Mehta",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "B.Tech in Computer Engineering",
+        "institution": "PICT Pune",
+        "graduationYear": "2018"
+      }
+    ],
+    "skills": [
+      "A/B Testing",
+      "Product Analytics",
+      "Jira",
+      "User Research"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Product Analyst",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Hinjewadi)",
+        "duration": "2019 - Present",
+        "years": 6.7,
+        "highlights": [
+          "Delivered Product Management initiatives using A/B Testing, Product Analytics, Jira across Pune (Hinjewadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Transparency & Explainability UX Requirements Framework",
+        "description": "Applied A/B Testing and Product Analytics in Product Management delivery."
+      },
+      {
+        "name": "Human-in-the-Loop Recruiter Review Workflow Specification",
+        "description": "Applied A/B Testing and Product Analytics in Product Management delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Yash Mehta (Pune (Hinjewadi))\nSkills: A/B Testing, Product Analytics, Jira, User Research\nExperience: Senior Product Analyst at BanerByte Solutions, Pune [2019 - Present] - Delivered Product Management initiatives using A/B Testing, Product Analytics, Jira across Pune (Hinjewadi) teams.\nProjects: AI Transparency & Explainability UX Requirements Framework (Applied A/B Testing and Product Analytics in Product Management delivery.); Human-in-the-Loop Recruiter Review Workflow Specification (Applied A/B Testing and Product Analytics in Product Management delivery.)\nEducation: B.Tech in Computer Engineering, PICT Pune (2018)"
+  },
+  {
+    "resumeId": "RES-036",
+    "employeeId": "EMP-010",
+    "fullName": "Saurabh Singh",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "M.Tech in Software Systems",
+        "institution": "COEP Technological University",
+        "graduationYear": "2015"
+      }
+    ],
+    "skills": [
+      "MongoDB",
+      "Node.js",
+      "REST APIs",
+      "Git"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Backend Engineer",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2015 - Present",
+        "years": 10.8,
+        "highlights": [
+          "Delivered Engineering initiatives using MongoDB, Node.js, REST APIs across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Microservices Rate Limiter and API Gateway Middleware",
+        "description": "Applied MongoDB and Node.js in Engineering delivery."
+      },
+      {
+        "name": "Distributed Audit Log Service using Node.js and MongoDB",
+        "description": "Applied MongoDB and Node.js in Engineering delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Saurabh Singh - Pune (Kharadi)\nskills -- MongoDB / Node.js / REST APIs / Git\nwork: Senior Backend Engineer @ BanerByte Solutions, Pune (2015 - Present). Delivered Engineering initiatives using MongoDB, Node.js, REST APIs across Pune (Kharadi) teams.\nprojects: Microservices Rate Limiter and API Gateway Middleware - Applied MongoDB and Node.js in Engineering delivery. | Distributed Audit Log Service using Node.js and MongoDB - Applied MongoDB and Node.js in Engineering delivery.\nedu: M.Tech in Software Systems | COEP Technological University 2015"
+  },
+  {
+    "resumeId": "RES-037",
+    "employeeId": "EMP-032",
+    "fullName": "Dev Bhat",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.Tech in Computer Engineering",
+        "institution": "Sinhgad College Pune",
+        "graduationYear": "2024"
+      }
+    ],
+    "skills": [
+      "Git",
+      "Selenium",
+      "Postman",
+      "Python",
+      "API Testing"
+    ],
+    "workExperience": [
+      {
+        "role": "Associate QA Automation Engineer",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Magarpatta)",
+        "duration": "2025 - Present",
+        "years": 0.8,
+        "highlights": [
+          "Delivered Quality Assurance initiatives using Git, Selenium, Postman across Pune (Magarpatta) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Automated REST API Contract & Zod Schema Validation Harness",
+        "description": "Applied Git and Selenium in Quality Assurance delivery."
+      }
+    ],
+    "certifications": [
+      "Postman API Testing Certification"
+    ],
+    "resumeText": "Dev Bhat\nLocation: Pune (Magarpatta)\n\nPROFESSIONAL SUMMARY\nAssociate QA Automation Engineer with 0.8 years of hands-on experience delivering production solutions in Git, Selenium, Postman, Python, API Testing.\n\nTECHNICAL SKILLS\n- Git, Selenium, Postman, Python, API Testing\n\nWORK EXPERIENCE\nAssociate QA Automation Engineer | Kothrud DataWorks Pvt Ltd, Pune (2025 - Present)\n  * Delivered Quality Assurance initiatives using Git, Selenium, Postman across Pune (Magarpatta) teams.\n\nPROJECTS\n- Automated REST API Contract & Zod Schema Validation Harness: Applied Git and Selenium in Quality Assurance delivery.\n\nEDUCATION\nB.Tech in Computer Engineering — Sinhgad College Pune (2024)\n\nCERTIFICATIONS\n- Postman API Testing Certification"
+  },
+  {
+    "resumeId": "RES-038",
+    "employeeId": "EMP-201",
+    "fullName": "Vihaan Bansal",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "B.Tech in Computer Engineering",
+        "institution": "Sinhgad College Pune",
+        "graduationYear": "2015"
+      }
+    ],
+    "skills": [
+      "CI/CD",
+      "Git",
+      "API Testing",
+      "Postman",
+      "Python",
+      "Selenium"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior QA Automation Engineer",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2015 - Present",
+        "years": 11.1,
+        "highlights": [
+          "Delivered Quality Assurance initiatives using CI/CD, Git, API Testing across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Automated REST API Contract & Zod Schema Validation Harness",
+        "description": "Applied CI/CD and Git in Quality Assurance delivery."
+      }
+    ],
+    "certifications": [
+      "ISTQB Certified Tester Foundation Level"
+    ],
+    "resumeText": "Vihaan Bansal (Pune (Viman Nagar))\nSkills: CI/CD, Git, API Testing, Postman, Python, Selenium\nExperience: Senior QA Automation Engineer at Kothrud DataWorks Pvt Ltd, Pune [2015 - Present] - Delivered Quality Assurance initiatives using CI/CD, Git, API Testing across Pune (Viman Nagar) teams.\nProjects: Automated REST API Contract & Zod Schema Validation Harness (Applied CI/CD and Git in Quality Assurance delivery.)\nEducation: B.Tech in Computer Engineering, Sinhgad College Pune (2015)\nCertifications: ISTQB Certified Tester Foundation Level"
+  },
+  {
+    "resumeId": "RES-039",
+    "employeeId": "EMP-174",
+    "fullName": "Saurabh Verma",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "MBA in IT & Systems",
+        "institution": "Symbiosis Pune",
+        "graduationYear": "2024"
+      }
+    ],
+    "skills": [
+      "Agile",
+      "PRD Writing",
+      "Jira",
+      "Product Analytics",
+      "A/B Testing"
+    ],
+    "workExperience": [
+      {
+        "role": "Product Analyst",
+        "company": "DeccanFin Technologies, Pune",
+        "location": "Pune (Magarpatta)",
+        "duration": "2024 - Present",
+        "years": 2.4,
+        "highlights": [
+          "Delivered Product Management initiatives using Agile, PRD Writing, Jira across Pune (Magarpatta) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Time-to-Shortlist Funnel Telemetry and Bottleneck Study",
+        "description": "Applied Agile and PRD Writing in Product Management delivery."
+      },
+      {
+        "name": "Human-in-the-Loop Recruiter Review Workflow Specification",
+        "description": "Applied Agile and PRD Writing in Product Management delivery."
+      }
+    ],
+    "certifications": [
+      "Certified Scrum Product Owner (CSPO)"
+    ],
+    "resumeText": "NAME: Saurabh Verma - Pune (Magarpatta)\nskills -- Agile / PRD Writing / Jira / Product Analytics / A/B Testing\nwork: Product Analyst @ DeccanFin Technologies, Pune (2024 - Present). Delivered Product Management initiatives using Agile, PRD Writing, Jira across Pune (Magarpatta) teams.\nprojects: Time-to-Shortlist Funnel Telemetry and Bottleneck Study - Applied Agile and PRD Writing in Product Management delivery. | Human-in-the-Loop Recruiter Review Workflow Specification - Applied Agile and PRD Writing in Product Management delivery.\nedu: MBA in IT & Systems | Symbiosis Pune 2024\ncerts: Certified Scrum Product Owner (CSPO)"
+  },
+  {
+    "resumeId": "RES-040",
+    "employeeId": "EMP-133",
+    "fullName": "Akshay Nair",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "B.E. in Computer Engineering",
+        "institution": "Cummins College Pune",
+        "graduationYear": "2019"
+      }
+    ],
+    "skills": [
+      "React",
+      "Express.js",
+      "Tailwind CSS",
+      "TypeScript"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Full Stack Engineer",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2020 - Present",
+        "years": 6.2,
+        "highlights": [
+          "Delivered Engineering initiatives using React, Express.js, Tailwind CSS across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Automated Resume Parser and Structured JSON Inspector",
+        "description": "Applied React and Express.js in Engineering delivery."
+      },
+      {
+        "name": "End-to-End Job Requisition and Applicant Tracking Portal",
+        "description": "Applied React and Express.js in Engineering delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Akshay Nair\nLocation: Pune (Kharadi)\n\nPROFESSIONAL SUMMARY\nSenior Full Stack Engineer with 6.2 years of hands-on experience delivering production solutions in React, Express.js, Tailwind CSS, TypeScript.\n\nTECHNICAL SKILLS\n- React, Express.js, Tailwind CSS, TypeScript\n\nWORK EXPERIENCE\nSenior Full Stack Engineer | Sahyadri Cloud Systems, Pune (2020 - Present)\n  * Delivered Engineering initiatives using React, Express.js, Tailwind CSS across Pune (Kharadi) teams.\n\nPROJECTS\n- Automated Resume Parser and Structured JSON Inspector: Applied React and Express.js in Engineering delivery.\n- End-to-End Job Requisition and Applicant Tracking Portal: Applied React and Express.js in Engineering delivery.\n\nEDUCATION\nB.E. in Computer Engineering — Cummins College Pune (2019)"
+  },
+  {
+    "resumeId": "RES-041",
+    "employeeId": "EMP-286",
+    "fullName": "Kabir Iyer",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2015"
+      }
+    ],
+    "skills": [
+      "Recharts",
+      "Vite",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Frontend Engineer",
+        "company": "DeccanFin Technologies, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2015 - Present",
+        "years": 10.7,
+        "highlights": [
+          "Delivered Engineering initiatives using Recharts, Vite, JavaScript across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Accessible Multi-Step Recruitment Workflow Component Library",
+        "description": "Applied Recharts and Vite in Engineering delivery."
+      },
+      {
+        "name": "Real-Time Client-Side File Staging and Preview UI",
+        "description": "Applied Recharts and Vite in Engineering delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "Kabir Iyer (Pune (Viman Nagar))\nSkills: Recharts, Vite, JavaScript, TypeScript\nExperience: Senior Frontend Engineer at DeccanFin Technologies, Pune [2015 - Present] - Delivered Engineering initiatives using Recharts, Vite, JavaScript across Pune (Viman Nagar) teams.\nProjects: Accessible Multi-Step Recruitment Workflow Component Library (Applied Recharts and Vite in Engineering delivery.); Real-Time Client-Side File Staging and Preview UI (Applied Recharts and Vite in Engineering delivery.)\nEducation: MCA, Savitribai Phule Pune University (2015)"
+  },
+  {
+    "resumeId": "RES-042",
+    "employeeId": "EMP-081",
+    "fullName": "Kunal Gupta",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "B.Tech in Computer Engineering",
+        "institution": "PICT Pune",
+        "graduationYear": "2016"
+      }
+    ],
+    "skills": [
+      "Jira",
+      "Product Analytics",
+      "A/B Testing",
+      "User Research",
+      "Agile",
+      "PRD Writing"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Product Analyst",
+        "company": "BanerByte Solutions, Pune",
+        "location": "Pune (Kharadi)",
+        "duration": "2016 - Present",
+        "years": 9.7,
+        "highlights": [
+          "Delivered Product Management initiatives using Jira, Product Analytics, A/B Testing across Pune (Kharadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Time-to-Shortlist Funnel Telemetry and Bottleneck Study",
+        "description": "Applied Jira and Product Analytics in Product Management delivery."
+      },
+      {
+        "name": "Human-in-the-Loop Recruiter Review Workflow Specification",
+        "description": "Applied Jira and Product Analytics in Product Management delivery."
+      }
+    ],
+    "certifications": [],
+    "resumeText": "NAME: Kunal Gupta - Pune (Kharadi)\nskills -- Jira / Product Analytics / A/B Testing / User Research / Agile / PRD Writing\nwork: Senior Product Analyst @ BanerByte Solutions, Pune (2016 - Present). Delivered Product Management initiatives using Jira, Product Analytics, A/B Testing across Pune (Kharadi) teams.\nprojects: Time-to-Shortlist Funnel Telemetry and Bottleneck Study - Applied Jira and Product Analytics in Product Management delivery. | Human-in-the-Loop Recruiter Review Workflow Specification - Applied Jira and Product Analytics in Product Management delivery.\nedu: B.Tech in Computer Engineering | PICT Pune 2016"
+  },
+  {
+    "resumeId": "RES-043",
+    "employeeId": "EMP-003",
+    "fullName": "Shubham Nair",
+    "resumeQuality": "detailed",
+    "education": [
+      {
+        "degree": "MCA",
+        "institution": "Savitribai Phule Pune University",
+        "graduationYear": "2017"
+      }
+    ],
+    "skills": [
+      "Tailwind CSS",
+      "React",
+      "HTML5",
+      "JavaScript",
+      "Vite",
+      "Recharts"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Frontend Engineer",
+        "company": "DeccanFin Technologies, Pune",
+        "location": "Pune (Hinjewadi)",
+        "duration": "2017 - Present",
+        "years": 9.2,
+        "highlights": [
+          "Delivered Engineering initiatives using Tailwind CSS, React, HTML5 across Pune (Hinjewadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Dark SaaS Analytics Dashboard in React and Recharts",
+        "description": "Applied Tailwind CSS and React in Engineering delivery."
+      }
+    ],
+    "certifications": [
+      "Meta Front-End Developer Certificate"
+    ],
+    "resumeText": "Shubham Nair\nLocation: Pune (Hinjewadi)\n\nPROFESSIONAL SUMMARY\nSenior Frontend Engineer with 9.2 years of hands-on experience delivering production solutions in Tailwind CSS, React, HTML5, JavaScript, Vite, Recharts.\n\nTECHNICAL SKILLS\n- Tailwind CSS, React, HTML5, JavaScript, Vite, Recharts\n\nWORK EXPERIENCE\nSenior Frontend Engineer | DeccanFin Technologies, Pune (2017 - Present)\n  * Delivered Engineering initiatives using Tailwind CSS, React, HTML5 across Pune (Hinjewadi) teams.\n\nPROJECTS\n- Dark SaaS Analytics Dashboard in React and Recharts: Applied Tailwind CSS and React in Engineering delivery.\n\nEDUCATION\nMCA — Savitribai Phule Pune University (2017)\n\nCERTIFICATIONS\n- Meta Front-End Developer Certificate"
+  },
+  {
+    "resumeId": "RES-044",
+    "employeeId": "EMP-050",
+    "fullName": "Kabir Deshmukh",
+    "resumeQuality": "concise",
+    "education": [
+      {
+        "degree": "M.Tech in Software Systems",
+        "institution": "COEP Technological University",
+        "graduationYear": "2018"
+      }
+    ],
+    "skills": [
+      "PostgreSQL",
+      "Git",
+      "Node.js",
+      "MongoDB",
+      "REST APIs",
+      "Redis"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Backend Engineer",
+        "company": "Sahyadri Cloud Systems, Pune",
+        "location": "Pune (Viman Nagar)",
+        "duration": "2018 - Present",
+        "years": 7.7,
+        "highlights": [
+          "Delivered Engineering initiatives using PostgreSQL, Git, Node.js across Pune (Viman Nagar) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "High-Throughput Candidate Ingestion API with Redis Caching",
+        "description": "Applied PostgreSQL and Git in Engineering delivery."
+      }
+    ],
+    "certifications": [
+      "MongoDB Certified Developer Associate"
+    ],
+    "resumeText": "Kabir Deshmukh (Pune (Viman Nagar))\nSkills: PostgreSQL, Git, Node.js, MongoDB, REST APIs, Redis\nExperience: Senior Backend Engineer at Sahyadri Cloud Systems, Pune [2018 - Present] - Delivered Engineering initiatives using PostgreSQL, Git, Node.js across Pune (Viman Nagar) teams.\nProjects: High-Throughput Candidate Ingestion API with Redis Caching (Applied PostgreSQL and Git in Engineering delivery.)\nEducation: M.Tech in Software Systems, COEP Technological University (2018)\nCertifications: MongoDB Certified Developer Associate"
+  },
+  {
+    "resumeId": "RES-045",
+    "employeeId": "EMP-254",
+    "fullName": "Aditi Gupta",
+    "resumeQuality": "imperfect",
+    "education": [
+      {
+        "degree": "M.Tech in Software Systems",
+        "institution": "COEP Technological University",
+        "graduationYear": "2016"
+      }
+    ],
+    "skills": [
+      "MongoDB",
+      "Docker",
+      "Redis",
+      "REST APIs",
+      "Express.js",
+      "Git"
+    ],
+    "workExperience": [
+      {
+        "role": "Senior Backend Engineer",
+        "company": "Kothrud DataWorks Pvt Ltd, Pune",
+        "location": "Pune (Hinjewadi)",
+        "duration": "2017 - Present",
+        "years": 8.6,
+        "highlights": [
+          "Delivered Engineering initiatives using MongoDB, Docker, Redis across Pune (Hinjewadi) teams."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Distributed Audit Log Service using Node.js and MongoDB",
+        "description": "Applied MongoDB and Docker in Engineering delivery."
+      },
+      {
+        "name": "High-Throughput Candidate Ingestion API with Redis Caching",
+        "description": "Applied MongoDB and Docker in Engineering delivery."
+      }
+    ],
+    "certifications": [
+      "AWS Certified Cloud Practitioner"
+    ],
+    "resumeText": "NAME: Aditi Gupta - Pune (Hinjewadi)\nskills -- MongoDB / Docker / Redis / REST APIs / Express.js / Git\nwork: Senior Backend Engineer @ Kothrud DataWorks Pvt Ltd, Pune (2017 - Present). Delivered Engineering initiatives using MongoDB, Docker, Redis across Pune (Hinjewadi) teams.\nprojects: Distributed Audit Log Service using Node.js and MongoDB - Applied MongoDB and Docker in Engineering delivery. | High-Throughput Candidate Ingestion API with Redis Caching - Applied MongoDB and Docker in Engineering delivery.\nedu: M.Tech in Software Systems | COEP Technological University 2016\ncerts: AWS Certified Cloud Practitioner"
+  }
+]

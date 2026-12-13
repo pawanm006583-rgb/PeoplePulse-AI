@@ -1,0 +1,2 @@
+totalRuns,successfulRuns,schemaValidityRatePct,skillF1Mean,skillF1StdDev,skillJaccardMean,gradYearAccuracyPct,meanLatencyMs,minLatencyMs,maxLatencyMs
+10,10,100.0,1.0,0.0,1.0,100.0,95542.5,80217.9,111385.7

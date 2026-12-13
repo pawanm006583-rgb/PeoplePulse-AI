@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prompts/schemas/resume_extraction.schema.json",
+  "title": "ResumeExtractionV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "promptVersion",
+    "resumeId",
+    "profileSummary",
+    "education",
+    "skills",
+    "workExperience",
+    "projects",
+    "certifications",
+    "evidenceQuotes",
+    "missingFields",
+    "uncertainties"
+  ],
+  "properties": {
+    "promptVersion": { "type": "string", "const": "v1" },
+    "resumeId": { "type": ["string", "null"] },
+    "profileSummary": { "type": "string" },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["degree", "institution", "graduationYear", "evidence"],
+        "properties": {
+          "degree": { "type": ["string", "null"] },
+          "institution": { "type": ["string", "null"] },
+          "graduationYear": { "type": ["string", "null"] },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "workExperience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["role", "company", "duration", "years", "highlights", "evidence"],
+        "properties": {
+          "role": { "type": ["string", "null"] },
+          "company": { "type": ["string", "null"] },
+          "duration": { "type": ["string", "null"] },
+          "years": { "type": ["number", "null"] },
+          "highlights": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "description", "evidence"],
+        "properties": {
+          "name": { "type": "string" },
+          "description": { "type": ["string", "null"] },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "evidenceQuotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["field", "claim", "quote"],
+        "properties": {
+          "field": { "type": "string" },
+          "claim": { "type": "string" },
+          "quote": { "type": "string" }
+        }
+      }
+    },
+    "missingFields": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "uncertainties": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}
